@@ -1,0 +1,9 @@
+{
+  "id": "personal-file-icons",
+  "name": "Personal File Icons",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Adds simple icons for folders, files, and Excalidraw drawings in the file explorer.",
+  "author": "Szymon Abramik",
+  "isDesktopOnly": false
+}

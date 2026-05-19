@@ -1,0 +1,22 @@
+{
+  "name": "personal-file-icons",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Obsidian plugin that adds icons to file explorer items.",
+  "author": "Szymon Abramik",
+  "license": "MIT",
+  "packageManager": "pnpm@11.1.2",
+  "main": "main.js",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "release:local": "node scripts/release-local.mjs",
+    "release:docker": "node scripts/release-local.mjs docker:build --skip-test",
+    "docker:build": "docker compose -f docker-compose.build.yml run --rm plugin-builder"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "obsidian": "latest",
+    "tslib": "^2.8.1",
+    "typescript": "^5.8.3"
+  }
+}
